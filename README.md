@@ -1,5 +1,3 @@
-[![Temario](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/TemarioEDAII.pdf)[![Manual de laboratorio](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/MADO-20_EDAII.pdf)
-
 # Estructura De Datos Y Algoritmos II
 
 [English version](./README.en.md) | **Español**

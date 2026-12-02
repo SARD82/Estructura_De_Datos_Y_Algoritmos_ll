@@ -1,4 +1,3 @@
-[![Syllabus](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/TemarioEDAII.pdf)[![Lab manual](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/MADO-20_EDAII.pdf)
 # Data Structures and Algorithms II
 
 **English** | [Versión en español](./README.md)
